@@ -35,10 +35,10 @@
                 android:resource="@xml/file_paths"></meta-data>
         </provider>
 
-        <!-- AdMob App ID (테스트. 출시 시 실제 App ID로 교체) -->
+        <!-- AdMob App ID (실제 앱 ID — 게임 코드의 광고 단위와 같은 계정) -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713"/>
+            android:value="ca-app-pub-9017259597860535~8543702321"/>
     </application>
 
     <!-- Permissions -->
